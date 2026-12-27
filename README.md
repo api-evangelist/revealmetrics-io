@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Reveal Metrics is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+Reveal Metrics provides a platform that aggregates advertising data, offering brand discovery, creative insights, and competitive comparisons. Users can explore millions of ads, see spend, creatives, and audience details across industries. The service includes a REST API and MCP server for programmatic access, enabling developers to integrate the dataset into applications and AI assistants. The site features documentation, pricing information, a blog, and sign‑up options for getting started.
 
 **Areas:** Company
 
@@ -72,15 +72,84 @@ Reveal Metrics is a company surfaced via the API Evangelist harvest backlog (sou
 
 Everything profiled for Reveal Metrics is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/revealmetrics-io/](https://apis.io/providers/revealmetrics-io/)** — or go straight to one of the APIs or properties below.
 
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Reveal Metrics Domain Security](https://apis.io/security/revealmetrics-io/revealmetrics-io-domain-security/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://revealmetrics.io/)
+- [Documentation](https://revealmetrics.io/features/developers)
+- [Getting started](https://revealmetrics.io/register)
+- [API reference](https://revealmetrics.io/features/developers)
+- [Pricing](https://revealmetrics.io/pricing)
+- [Blog](https://revealmetrics.io/blog)
+- [Terms of service](https://revealmetrics.io/terms)
+- [Privacy policy](https://revealmetrics.io/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/revealmetrics-io/](https://apis.io/providers/revealmetrics-io/).
+**Kin Score 1.3** — minimal · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 33.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 1.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/revealmetrics-io/](https://apis.io/providers/revealmetrics-io/).
 
 ## How this profile is made
 
