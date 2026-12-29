@@ -66,15 +66,37 @@
 
 Reveal Metrics provides a platform that aggregates advertising data, offering brand discovery, creative insights, and competitive comparisons. Users can explore millions of ads, see spend, creatives, and audience details across industries. The service includes a REST API and MCP server for programmatic access, enabling developers to integrate the dataset into applications and AI assistants. The site features documentation, pricing information, a blog, and sign‑up options for getting started.
 
-**Areas:** Company
+**Areas:** Advertising · Data · Analytics · Marketing · API
 
 ## Reveal Metrics on APIs.io
 
 Everything profiled for Reveal Metrics is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/revealmetrics-io/](https://apis.io/providers/revealmetrics-io/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Reveal Metrics API](https://apis.io/apis/revealmetrics-io/revealmetrics-io-api/) — Reveal Metrics API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-29); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [GetApiV1BrandsResponse](https://apis.io/schemas/revealmetrics-io/revealmetrics-io-get-api-v1-brands-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Revealmetrics Io Context](https://apis.io/jsonld/revealmetrics-io/revealmetrics-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Reveal Metrics API Rules](https://apis.io/rules/revealmetrics-io/revealmetrics-io-rules/)
 
 #### Security (1)
 
